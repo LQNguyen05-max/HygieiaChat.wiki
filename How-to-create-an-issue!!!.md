@@ -1,7 +1,5 @@
 Good afternoon fellow members of HygieiaChat Team! 
 
-Here is your first test! Make an issue!
-
 📘 **GitHub Issue Management Guide**
 
 Introduction
